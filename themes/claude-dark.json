@@ -391,7 +391,13 @@
         "constant.language.boolean",
         "constant.language.null",
         "constant.language.nullptr",
-        "constant.language.undefined"
+        "constant.language.undefined",
+        "keyword.other.true",
+        "keyword.other.false",
+        "keyword.other.null",
+        "keyword.other.nullptr",
+        "keyword.other.undefined",
+        "keyword.constant.bool"
       ],
       "settings": {
         "foreground": "#0891B2"
