@@ -252,7 +252,7 @@
     "symbolIcon.interfaceForeground": "#6A9BCC",
     "symbolIcon.propertyForeground": "#DED8CE",
     "symbolIcon.variableForeground": "#DED8CE",
-    "symbolIcon.stringForeground": "#4EBA65",
+    "symbolIcon.stringForeground": "#91C882",
     "symbolIcon.numberForeground": "#827DBD",
     "symbolIcon.booleanForeground": "#827DBD",
     "symbolIcon.keywordForeground": "#D77757",
@@ -312,7 +312,7 @@
       "foreground": "#D77757"
     },
     "string": {
-      "foreground": "#4EBA65"
+      "foreground": "#91C882"
     },
     "number": {
       "foreground": "#827DBD"
@@ -373,7 +373,7 @@
         "string.template"
       ],
       "settings": {
-        "foreground": "#4EBA65"
+        "foreground": "#91C882"
       }
     },
     {
