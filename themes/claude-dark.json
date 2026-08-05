@@ -254,7 +254,7 @@
     "symbolIcon.variableForeground": "#DED8CE",
     "symbolIcon.stringForeground": "#4EBA65",
     "symbolIcon.numberForeground": "#827DBD",
-    "symbolIcon.booleanForeground": "#827DBD",
+    "symbolIcon.booleanForeground": "#0891B2",
     "symbolIcon.keywordForeground": "#D77757",
     "menu.background": "#383835",
     "menu.foreground": "#DED8CE",
@@ -318,7 +318,7 @@
       "foreground": "#827DBD"
     },
     "boolean": {
-      "foreground": "#827DBD"
+      "foreground": "#0891B2"
     },
     "comment": {
       "foreground": "#999999"
@@ -377,14 +377,23 @@
       }
     },
     {
-      "name": "Numbers & Booleans",
+      "name": "Numbers",
       "scope": [
-        "constant.numeric",
-        "constant.language.boolean",
-        "constant.language.null"
+        "constant.numeric"
       ],
       "settings": {
         "foreground": "#827DBD"
+      }
+    },
+    {
+      "name": "Booleans & Null",
+      "scope": [
+        "constant.language.boolean",
+        "constant.language.bool",
+        "constant.language.null"
+      ],
+      "settings": {
+        "foreground": "#0891B2"
       }
     },
     {
