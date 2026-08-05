@@ -386,24 +386,6 @@
       }
     },
     {
-      "name": "Booleans & Null",
-      "scope": [
-        "constant.language.boolean",
-        "constant.language.null",
-        "constant.language.nullptr",
-        "constant.language.undefined",
-        "keyword.other.true",
-        "keyword.other.false",
-        "keyword.other.null",
-        "keyword.other.nullptr",
-        "keyword.other.undefined",
-        "keyword.constant.bool"
-      ],
-      "settings": {
-        "foreground": "#0891B2"
-      }
-    },
-    {
       "name": "Constants & Language Variables",
       "scope": [
         "entity.name.constant",
@@ -414,6 +396,28 @@
       ],
       "settings": {
         "foreground": "#827DBD"
+      }
+    },
+    {
+      "name": "Booleans & Null",
+      "scope": [
+        "constant.language.boolean",
+        "constant.language.true",
+        "constant.language.false",
+        "constant.language.null",
+        "constant.language.nullptr",
+        "constant.language.undefined",
+        "constant.language.python",
+        "keyword.other.true",
+        "keyword.other.false",
+        "keyword.other.null",
+        "keyword.other.nullptr",
+        "keyword.other.undefined",
+        "keyword.constant.bool",
+        "keyword.constant.null"
+      ],
+      "settings": {
+        "foreground": "#0891B2"
       }
     },
     {
