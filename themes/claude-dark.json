@@ -139,7 +139,7 @@
     "terminal.ansiYellow": "#CA8A04",
     "terminal.ansiBlue": "#6A9BCC",
     "terminal.ansiMagenta": "#827DBD",
-    "terminal.ansiCyan": "#77C3D5",
+    "terminal.ansiCyan": "#52B2C9",
     "terminal.ansiWhite": "#c3c2b7",
     "terminal.ansiBrightBlack": "#505050",
     "terminal.ansiBrightRed": "#FF6B80",
@@ -167,7 +167,7 @@
     "gitDecoration.untrackedResourceForeground": "#38A660",
     "gitDecoration.ignoredResourceForeground": "#505050",
     "gitDecoration.conflictingResourceForeground": "#D77757",
-    "gitDecoration.submoduleResourceForeground": "#77C3D5",
+    "gitDecoration.submoduleResourceForeground": "#52B2C9",
     "breadcrumb.background": "#1A1A19",
     "breadcrumb.foreground": "#999999",
     "breadcrumb.focusForeground": "#D77757",
@@ -318,7 +318,7 @@
       "foreground": "#827DBD"
     },
     "boolean": {
-      "foreground": "#77C3D5"
+      "foreground": "#52B2C9"
     },
     "comment": {
       "foreground": "#999999"
@@ -417,7 +417,7 @@
         "keyword.constant.null"
       ],
       "settings": {
-        "foreground": "#77C3D5"
+        "foreground": "#52B2C9"
       }
     },
     {
