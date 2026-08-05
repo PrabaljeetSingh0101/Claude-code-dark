@@ -254,7 +254,7 @@
     "symbolIcon.variableForeground": "#DED8CE",
     "symbolIcon.stringForeground": "#4EBA65",
     "symbolIcon.numberForeground": "#827DBD",
-    "symbolIcon.booleanForeground": "#0891B2",
+    "symbolIcon.booleanForeground": "#827DBD",
     "symbolIcon.keywordForeground": "#D77757",
     "menu.background": "#383835",
     "menu.foreground": "#DED8CE",
@@ -318,7 +318,7 @@
       "foreground": "#827DBD"
     },
     "boolean": {
-      "foreground": "#0891B2"
+      "foreground": "#827DBD"
     },
     "comment": {
       "foreground": "#999999"
@@ -389,7 +389,9 @@
       "name": "Booleans & Null",
       "scope": [
         "constant.language.boolean",
-        "constant.language.null"
+        "constant.language.null",
+        "constant.language.nullptr",
+        "constant.language.undefined"
       ],
       "settings": {
         "foreground": "#0891B2"
