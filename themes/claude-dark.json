@@ -389,7 +389,6 @@
       "name": "Booleans & Null",
       "scope": [
         "constant.language.boolean",
-        "constant.language.bool",
         "constant.language.null"
       ],
       "settings": {
