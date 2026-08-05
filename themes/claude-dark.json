@@ -270,16 +270,16 @@
   "semanticHighlighting": true,
   "semanticTokenColors": {
     "class": {
-      "foreground": "#4EBA65"
+      "foreground": "#91C882"
     },
     "interface": {
-      "foreground": "#4EBA65"
+      "foreground": "#91C882"
     },
     "type": {
-      "foreground": "#4EBA65"
+      "foreground": "#91C882"
     },
     "enum": {
-      "foreground": "#4EBA65"
+      "foreground": "#91C882"
     },
     "namespace": {
       "foreground": "#E8E4DC"
@@ -430,7 +430,7 @@
         "support.class"
       ],
       "settings": {
-        "foreground": "#4EBA65"
+        "foreground": "#91C882"
       }
     },
     {

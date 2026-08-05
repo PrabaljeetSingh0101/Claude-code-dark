@@ -1,4 +1,4 @@
-# Claude Code Dark
+# Claude Clay Dark
 
 A dark theme that feels quiet, focused, and calm.
 <!-- 
@@ -8,7 +8,7 @@ A dark theme that feels quiet, focused, and calm.
 
 A theme that stays out of your way and lets you focus.
 
-Inspired from the Claude Code — covers surfaces, syntax, accents, git states, debugger and terminal.
+Inspired from the Claude.
 
 ---
 
