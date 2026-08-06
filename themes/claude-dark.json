@@ -173,8 +173,8 @@
     "breadcrumb.focusForeground": "#D77757",
     "breadcrumb.activeSelectionForeground": "#DED8CE",
     "breadcrumbPicker.background": "#1A1A19",
-    "notifications.background": "#282726",
-    "notificationCenterHeader.background": "#282726",
+    "notifications.background": "#292929",
+    "notificationCenterHeader.background": "#292929",
     "notifications.foreground": "#C3C2B7",
     "notifications.border": "#2a2a29",
     "notificationCenter.border": "#2a2a29",
@@ -252,7 +252,7 @@
     "symbolIcon.interfaceForeground": "#6A9BCC",
     "symbolIcon.propertyForeground": "#DED8CE",
     "symbolIcon.variableForeground": "#DED8CE",
-    "symbolIcon.stringForeground": "#91C882",
+    "symbolIcon.stringForeground": "#4EBA65",
     "symbolIcon.numberForeground": "#827DBD",
     "symbolIcon.booleanForeground": "#827DBD",
     "symbolIcon.keywordForeground": "#D77757",
@@ -312,7 +312,7 @@
       "foreground": "#D77757"
     },
     "string": {
-      "foreground": "#91C882"
+      "foreground": "#4EBA65"
     },
     "number": {
       "foreground": "#827DBD"
@@ -373,7 +373,7 @@
         "string.template"
       ],
       "settings": {
-        "foreground": "#91C882"
+        "foreground": "#4EBA65"
       }
     },
     {
