@@ -566,7 +566,7 @@
         "markup.heading"
       ],
       "settings": {
-        "foreground": "#D77757"
+        "foreground": "#6A9BCC"
       }
     },
     {
@@ -576,7 +576,7 @@
         "string.other.link"
       ],
       "settings": {
-        "foreground": "#6A9BCC"
+        "foreground": "#D97757"
       }
     },
     {
@@ -596,7 +596,7 @@
         "markup.inline.raw.markdown"
       ],
       "settings": {
-        "foreground": "#6A9BCC"
+        "foreground": "#D97757"
       }
     },
     {
