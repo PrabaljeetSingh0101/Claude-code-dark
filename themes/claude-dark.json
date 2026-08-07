@@ -377,6 +377,15 @@
       }
     },
     {
+      "name": "Regular Expressions",
+      "scope": [
+        "string.regexp"
+      ],
+      "settings": {
+        "foreground": "#CA8A04"
+      }
+    },
+    {
       "name": "Escape Characters",
       "scope": [
         "constant.character.escape",
@@ -566,7 +575,7 @@
         "markup.heading"
       ],
       "settings": {
-        "foreground": "#6A9BCC"
+        "foreground": "#D77757"
       }
     },
     {
@@ -576,27 +585,16 @@
         "string.other.link"
       ],
       "settings": {
-        "foreground": "#D97757"
+        "foreground": "#6A9BCC"
       }
     },
     {
       "name": "Markdown Bold",
       "scope": [
-        "markup.bold",
-        "markup.bold.markdown"
+        "markup.bold"
       ],
       "settings": {
         "fontStyle": "bold"
-      }
-    },
-    {
-      "name": "Markdown Inline Code",
-      "scope": [
-        "markup.inline.raw.string.markdown",
-        "markup.inline.raw.markdown"
-      ],
-      "settings": {
-        "foreground": "#D97757"
       }
     },
     {
