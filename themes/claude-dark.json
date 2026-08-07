@@ -603,6 +603,21 @@
       "settings": {
         "foreground": "#FAC35F"
       }
+    },
+    {
+      "name": "Decorators & Annotations",
+      "scope": [
+        "meta.decorator",
+        "entity.name.function.decorator",
+        "punctuation.decorator",
+        "meta.annotation",
+        "entity.name.type.annotation",
+        "punctuation.definition.annotation",
+        "storage.type.annotation"
+      ],
+      "settings": {
+        "foreground": "#D97757"
+      }
     }
   ]
 }
