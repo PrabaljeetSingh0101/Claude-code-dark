@@ -388,6 +388,21 @@
       }
     },
     {
+      "name": "Template Literals & Interpolation",
+      "scope": [
+        "punctuation.definition.template-expression.begin",
+        "punctuation.definition.template-expression.end",
+        "punctuation.section.embedded",
+        "meta.template.expression",
+        "meta.embedded.line",
+        "punctuation.definition.interpolation",
+        "punctuation.section.interpolation"
+      ],
+      "settings": {
+        "foreground": "#CA8A04"
+      }
+    },
+    {
       "name": "Numbers",
       "scope": [
         "constant.numeric"
