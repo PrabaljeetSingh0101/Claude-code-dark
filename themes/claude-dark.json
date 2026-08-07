@@ -75,7 +75,7 @@
     "editorBracketHighlight.foreground5": "#82AADC",
     "editorBracketHighlight.foreground6": "#FAC35F",
     "editorGutter.background": "#1A1A19",
-    "editorGutter.addedBackground": "#38A660",
+    "editorGutter.addedBackground": "#7A925E",
     "editorGutter.modifiedBackground": "#E0AD72",
     "editorGutter.deletedBackground": "#C74E39",
     "editorWidget.background": "#1A1A19",
@@ -160,11 +160,11 @@
     "minimapSlider.background": "#99999915",
     "minimapSlider.hoverBackground": "#99999930",
     "minimapSlider.activeBackground": "#99999940",
-    "gitDecoration.addedResourceForeground": "#38A660",
+    "gitDecoration.addedResourceForeground": "#7A925E",
     "gitDecoration.modifiedResourceForeground": "#E0AD72",
     "gitDecoration.deletedResourceForeground": "#C74E39",
     "gitDecoration.renamedResourceForeground": "#6A9BCC",
-    "gitDecoration.untrackedResourceForeground": "#38A660",
+    "gitDecoration.untrackedResourceForeground": "#7A925E",
     "gitDecoration.ignoredResourceForeground": "#505050",
     "gitDecoration.conflictingResourceForeground": "#D77757",
     "gitDecoration.submoduleResourceForeground": "#52B2C9",
@@ -252,7 +252,7 @@
     "symbolIcon.interfaceForeground": "#6A9BCC",
     "symbolIcon.propertyForeground": "#DED8CE",
     "symbolIcon.variableForeground": "#DED8CE",
-    "symbolIcon.stringForeground": "#9BE963",
+    "symbolIcon.stringForeground": "#4EBA65",
     "symbolIcon.numberForeground": "#827DBD",
     "symbolIcon.booleanForeground": "#827DBD",
     "symbolIcon.keywordForeground": "#D77757",
@@ -312,7 +312,7 @@
       "foreground": "#D77757"
     },
     "string": {
-      "foreground": "#9BE963"
+      "foreground": "#4EBA65"
     },
     "number": {
       "foreground": "#827DBD"
@@ -373,7 +373,7 @@
         "string.template"
       ],
       "settings": {
-        "foreground": "#9BE963"
+        "foreground": "#4EBA65"
       }
     },
     {
