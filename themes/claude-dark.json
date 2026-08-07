@@ -633,6 +633,16 @@
       "settings": {
         "foreground": "#D97757"
       }
+    },
+    {
+      "name": "Java Package & Import Paths",
+      "scope": [
+        "storage.modifier.package.java",
+        "storage.modifier.import.java"
+      ],
+      "settings": {
+        "foreground": "#DED8CE"
+      }
     }
   ]
 }
