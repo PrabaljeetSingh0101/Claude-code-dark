@@ -281,6 +281,9 @@
     "enum": {
       "foreground": "#4EBA65"
     },
+    "enumMember": {
+      "foreground": "#827DBD"
+    },
     "namespace": {
       "foreground": "#DED8CE"
     },
