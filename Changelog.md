@@ -4,6 +4,18 @@ All notable changes to **Claude Code Dark** are documented here.
 
 This format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project uses [Semantic Versioning](https://semver.org/).
 
+## [1.4.0] - 2026-08-11
+
+### Changed
+- **Booleans & Escape Characters**: Updated `true`, `false`, `null`, and string escape characters (e.g. `\n`) to a distinct cyan (`#52B2C9`).
+- **Decorators & Annotations**: Added dedicated styling for Python decorators, Java annotations, and C#/Rust attributes with terracotta (`#D97757`).
+- **Template Literals & Interpolation**: Mapped variables inside template strings (e.g. `${variable}`) to dark gold (`#CA8A04`) for easy distinction.
+- **Regular Expressions**: Gave regex strings their own dedicated dark gold highlight (`#CA8A04`) so they don't blend with normal text strings.
+- **Enum Members**: Added semantic token rules for enum values (e.g. `Color::RED`) to render in purple (`#827DBD`), matching standard constants.
+- **Java Paths**: Updated Java package and import paths to standard text color (`#DED8CE`) to prevent keyword blending.
+- **Symbol Icons**: Perfectly aligned tree view/autocomplete symbol icons with the syntax palette (Classes/Interfaces to green, Booleans to cyan, Methods to ice blue).
+- **Notifications & UI Hover**: Refined notification backgrounds to `#292929` and list/hover highlights to `#333333` for smoother contrast.
+
 ## [1.3.0] - 2026-08-04
 
 ### Changed
