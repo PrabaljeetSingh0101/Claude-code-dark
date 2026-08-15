@@ -4,6 +4,15 @@ All notable changes to **Claude Code Dark** are documented here.
 
 This format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project uses [Semantic Versioning](https://semver.org/).
 
+## [1.3.2] - 2026-08-15
+
+### Changed
+- **Settings & Context Menu Popups**: Updated menu background to `#202021` and item hover/selection highlight to `#151515`.
+- **Green Syntax Refinement**: Fine-tuned green color across strings, types, classes, interfaces, enums, and symbol icons to `#64C663`.
+- **Bracket Highlight Sequence**: Updated to a 3-color cycle: Gold (`#FAC35F`) $\rightarrow$ Violet (`#C882B4`) $\rightarrow$ Ice Blue (`#82AADC`).
+- **Brand Terracotta Accents**: Standardized keywords, badges, and breadcrumb focus accents to `#D97757`.
+- **Editor Background**: Retained the deep warm `#1A1A19` canvas across editor, gutter, sticky scroll, and widgets.
+
 ## [1.3.1] - 2026-08-11
 
 ### Changed
