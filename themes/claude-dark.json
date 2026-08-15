@@ -28,7 +28,7 @@
     "activityBar.activeFocusBorder": "#C3C2B7",
     "activityBar.activeBackground": "#37373720",
     "activityBar.border": "#2a2a29",
-    "activityBarBadge.background": "#D77757",
+    "activityBarBadge.background": "#D97757",
     "activityBarBadge.foreground": "#DED8CE",
     "sideBar.background": "#171716",
     "sideBar.foreground": "#C3C2B7",
@@ -107,7 +107,7 @@
     "statusBar.debuggingForeground": "#DED8CE",
     "statusBarItem.hoverBackground": "#323233",
     "statusBarItem.hoverForeground": "#DED8CE",
-    "statusBarItem.remoteBackground": "#D77757",
+    "statusBarItem.remoteBackground": "#D97757",
     "statusBarItem.remoteForeground": "#DED8CE",
     "input.background": "#1B1B1A",
     "input.foreground": "#DED8CE",
@@ -153,7 +153,7 @@
     "scrollbarSlider.background": "#99999920",
     "scrollbarSlider.hoverBackground": "#99999940",
     "scrollbarSlider.activeBackground": "#99999960",
-    "minimap.findMatchHighlight": "#D7775780",
+    "minimap.findMatchHighlight": "#D9775780",
     "minimap.selectionHighlight": "#264F7880",
     "minimap.errorHighlight": "#FF6B80",
     "minimap.warningHighlight": "#FFC107",
@@ -166,11 +166,11 @@
     "gitDecoration.renamedResourceForeground": "#6A9BCC",
     "gitDecoration.untrackedResourceForeground": "#38A660",
     "gitDecoration.ignoredResourceForeground": "#505050",
-    "gitDecoration.conflictingResourceForeground": "#D77757",
+    "gitDecoration.conflictingResourceForeground": "#D97757",
     "gitDecoration.submoduleResourceForeground": "#52B2C9",
     "breadcrumb.background": "#1B1B1A",
     "breadcrumb.foreground": "#999999",
-    "breadcrumb.focusForeground": "#D77757",
+    "breadcrumb.focusForeground": "#D97757",
     "breadcrumb.activeSelectionForeground": "#DED8CE",
     "breadcrumbPicker.background": "#1B1B1A",
     "notifications.background": "#292929",
@@ -190,12 +190,12 @@
     "peekViewResult.background": "#1B1B1A",
     "peekViewResult.fileForeground": "#DED8CE",
     "peekViewResult.lineForeground": "#999999",
-    "peekViewResult.matchHighlightBackground": "#D7775730",
+    "peekViewResult.matchHighlightBackground": "#D9775730",
     "peekViewResult.selectionBackground": "#264F78",
     "peekViewResult.selectionForeground": "#DED8CE",
     "peekViewTitle.background": "#1B1B1A",
     "peekViewTitleDescription.foreground": "#999999",
-    "peekViewTitleLabel.foreground": "#D77757",
+    "peekViewTitleLabel.foreground": "#D97757",
     "mergeEditor.change.background": "#225C2B20",
     "mergeEditor.change.word.background": "#225C2B40",
     "mergeEditor.conflict.unhandledUnfocused.border": "#FBBC0480",
@@ -206,8 +206,8 @@
     "merge.currentContentBackground": "#225C2B20",
     "merge.incomingHeaderBackground": "#264F7840",
     "merge.incomingContentBackground": "#264F7820",
-    "merge.commonHeaderBackground": "#D7775730",
-    "merge.commonContentBackground": "#D7775715",
+    "merge.commonHeaderBackground": "#D9775730",
+    "merge.commonContentBackground": "#D9775715",
     "merge.border": "#2a2a29",
     "debugToolBar.background": "#1B1B1A",
     "debugToolBar.border": "#00000000",
@@ -217,7 +217,7 @@
     "debugIcon.startForeground": "#66CC6F",
     "debugIcon.pauseForeground": "#FAC35F",
     "debugIcon.stopForeground": "#FF6B80",
-    "debugIcon.restartForeground": "#D77757",
+    "debugIcon.restartForeground": "#D97757",
     "debugIcon.stepOverForeground": "#6A9BCC",
     "debugIcon.stepIntoForeground": "#6A9BCC",
     "debugIcon.stepOutForeground": "#6A9BCC",
@@ -255,7 +255,7 @@
     "symbolIcon.stringForeground": "#66CC6F",
     "symbolIcon.numberForeground": "#827DBD",
     "symbolIcon.booleanForeground": "#52B2C9",
-    "symbolIcon.keywordForeground": "#D77757",
+    "symbolIcon.keywordForeground": "#D97757",
     "menu.background": "#383835",
     "menu.foreground": "#DED8CE",
     "menu.selectionBackground": "#264F78",
@@ -312,7 +312,7 @@
       "foreground": "#DED8CE"
     },
     "keyword": {
-      "foreground": "#D77757"
+      "foreground": "#D97757"
     },
     "string": {
       "foreground": "#66CC6F"
@@ -345,7 +345,7 @@
         "keyword.control"
       ],
       "settings": {
-        "foreground": "#D77757"
+        "foreground": "#D97757"
       }
     },
     {
@@ -365,7 +365,7 @@
         "storage.modifier"
       ],
       "settings": {
-        "foreground": "#D77757"
+        "foreground": "#D97757"
       }
     },
     {
@@ -578,7 +578,7 @@
         "markup.heading"
       ],
       "settings": {
-        "foreground": "#D77757"
+        "foreground": "#D97757"
       }
     },
     {
