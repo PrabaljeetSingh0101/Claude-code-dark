@@ -245,14 +245,14 @@
     "editorInlayHint.parameterForeground": "#999999",
     "editorCodeLens.foreground": "#999999",
     "tree.indentGuidesStroke": "#2a2a29",
-    "symbolIcon.classForeground": "#9BE963",
-    "symbolIcon.enumeratorForeground": "#9BE963",
+    "symbolIcon.classForeground": "#4EBA65",
+    "symbolIcon.enumeratorForeground": "#4EBA65",
     "symbolIcon.eventForeground": "#FAC35F",
     "symbolIcon.methodForeground": "#BAD0EC",
-    "symbolIcon.interfaceForeground": "#9BE963",
+    "symbolIcon.interfaceForeground": "#4EBA65",
     "symbolIcon.propertyForeground": "#DED8CE",
     "symbolIcon.variableForeground": "#DED8CE",
-    "symbolIcon.stringForeground": "#4EBA65",
+    "symbolIcon.stringForeground": "#9BE963",
     "symbolIcon.numberForeground": "#827DBD",
     "symbolIcon.booleanForeground": "#52B2C9",
     "symbolIcon.keywordForeground": "#D77757",
@@ -270,16 +270,16 @@
   "semanticHighlighting": true,
   "semanticTokenColors": {
     "class": {
-      "foreground": "#9BE963"
+      "foreground": "#4EBA65"
     },
     "interface": {
-      "foreground": "#9BE963"
+      "foreground": "#4EBA65"
     },
     "type": {
-      "foreground": "#9BE963"
+      "foreground": "#4EBA65"
     },
     "enum": {
-      "foreground": "#9BE963"
+      "foreground": "#4EBA65"
     },
     "enumMember": {
       "foreground": "#827DBD"
@@ -315,7 +315,7 @@
       "foreground": "#D77757"
     },
     "string": {
-      "foreground": "#4EBA65"
+      "foreground": "#9BE963"
     },
     "number": {
       "foreground": "#827DBD"
@@ -373,10 +373,15 @@
       "scope": [
         "string",
         "string.quoted",
-        "string.template"
+        "string.quoted.single",
+        "string.quoted.double",
+        "string.quoted.triple",
+        "string.quoted.other",
+        "string.template",
+        "punctuation.definition.string"
       ],
       "settings": {
-        "foreground": "#4EBA65"
+        "foreground": "#9BE963"
       }
     },
     {
@@ -488,7 +493,7 @@
         "support.class"
       ],
       "settings": {
-        "foreground": "#9BE963"
+        "foreground": "#4EBA65"
       }
     },
     {
