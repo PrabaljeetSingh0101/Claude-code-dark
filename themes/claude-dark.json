@@ -256,16 +256,16 @@
     "symbolIcon.numberForeground": "#827DBD",
     "symbolIcon.booleanForeground": "#52B2C9",
     "symbolIcon.keywordForeground": "#D97757",
-    "menu.background": "#383835",
+    "menu.background": "#202021",
     "menu.foreground": "#DED8CE",
-    "menu.selectionBackground": "#264F78",
+    "menu.selectionBackground": "#151515",
     "menu.selectionForeground": "#DED8CE",
     "menu.separatorBackground": "#2a2a29",
     "menu.border": "#2a2a29",
-    "dropdown.background": "#383835",
+    "dropdown.background": "#202021",
     "dropdown.foreground": "#DED8CE",
     "dropdown.border": "#2a2a29",
-    "dropdown.listBackground": "#383835"
+    "dropdown.listBackground": "#202021"
   },
   "semanticHighlighting": true,
   "semanticTokenColors": {
