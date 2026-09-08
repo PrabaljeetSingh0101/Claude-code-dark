@@ -245,11 +245,11 @@
     "editorInlayHint.parameterForeground": "#999999",
     "editorCodeLens.foreground": "#999999",
     "tree.indentGuidesStroke": "#2a2a29",
-    "symbolIcon.classForeground": "#16A34A",
-    "symbolIcon.enumeratorForeground": "#16A34A",
+    "symbolIcon.classForeground": "#6A9BCC",
+    "symbolIcon.enumeratorForeground": "#6A9BCC",
     "symbolIcon.eventForeground": "#FAC35F",
     "symbolIcon.methodForeground": "#BAD0EC",
-    "symbolIcon.interfaceForeground": "#16A34A",
+    "symbolIcon.interfaceForeground": "#6A9BCC",
     "symbolIcon.propertyForeground": "#DED8CE",
     "symbolIcon.variableForeground": "#DED8CE",
     "symbolIcon.stringForeground": "#64C663",
@@ -270,16 +270,16 @@
   "semanticHighlighting": true,
   "semanticTokenColors": {
     "class": {
-      "foreground": "#16A34A"
+      "foreground": "#6A9BCC"
     },
     "interface": {
-      "foreground": "#16A34A"
+      "foreground": "#6A9BCC"
     },
     "type": {
-      "foreground": "#16A34A"
+      "foreground": "#6A9BCC"
     },
     "enum": {
-      "foreground": "#16A34A"
+      "foreground": "#6A9BCC"
     },
     "enumMember": {
       "foreground": "#827DBD"
@@ -551,7 +551,7 @@
         "support.class"
       ],
       "settings": {
-        "foreground": "#16A34A"
+        "foreground": "#6A9BCC"
       }
     },
     {
