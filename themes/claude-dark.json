@@ -245,11 +245,11 @@
     "editorInlayHint.parameterForeground": "#999999",
     "editorCodeLens.foreground": "#999999",
     "tree.indentGuidesStroke": "#2a2a29",
-    "symbolIcon.classForeground": "#4EC9B0",
-    "symbolIcon.enumeratorForeground": "#4EC9B0",
+    "symbolIcon.classForeground": "#64C663",
+    "symbolIcon.enumeratorForeground": "#64C663",
     "symbolIcon.eventForeground": "#FAC35F",
     "symbolIcon.methodForeground": "#BAD0EC",
-    "symbolIcon.interfaceForeground": "#4EC9B0",
+    "symbolIcon.interfaceForeground": "#64C663",
     "symbolIcon.propertyForeground": "#DED8CE",
     "symbolIcon.variableForeground": "#DED8CE",
     "symbolIcon.stringForeground": "#64C663",
@@ -270,16 +270,16 @@
   "semanticHighlighting": true,
   "semanticTokenColors": {
     "class": {
-      "foreground": "#4EC9B0"
+      "foreground": "#64C663"
     },
     "interface": {
-      "foreground": "#4EC9B0"
+      "foreground": "#64C663"
     },
     "type": {
-      "foreground": "#4EC9B0"
+      "foreground": "#64C663"
     },
     "enum": {
-      "foreground": "#4EC9B0"
+      "foreground": "#64C663"
     },
     "enumMember": {
       "foreground": "#827DBD"
@@ -325,6 +325,18 @@
     },
     "comment": {
       "foreground": "#999999"
+    },
+    "newOperator": {
+      "foreground": "#D97757"
+    },
+    "stringLiteral": {
+      "foreground": "#64C663"
+    },
+    "customLiteral": {
+      "foreground": "#827DBD"
+    },
+    "numberLiteral": {
+      "foreground": "#827DBD"
     }
   },
   "tokenColors": [
@@ -342,7 +354,20 @@
       "name": "Keywords",
       "scope": [
         "keyword",
-        "keyword.control"
+        "keyword.control",
+        "keyword.operator.new",
+        "keyword.operator.delete",
+        "keyword.operator.expression",
+        "keyword.operator.cast",
+        "keyword.operator.sizeof",
+        "keyword.operator.alignof",
+        "keyword.operator.typeid",
+        "keyword.operator.noexcept",
+        "keyword.operator.wordlike",
+        "keyword.operator.instanceof",
+        "keyword.operator.logical.python",
+        "keyword.other.using",
+        "keyword.other.directive.using"
       ],
       "settings": {
         "foreground": "#D97757"
@@ -352,7 +377,27 @@
       "name": "Storage Types",
       "scope": [
         "storage.type",
-        "storage.type.modifier"
+        "storage.type.modifier",
+        "storage.type.numeric.go",
+        "storage.type.byte.go",
+        "storage.type.boolean.go",
+        "storage.type.string.go",
+        "storage.type.uintptr.go",
+        "storage.type.error.go",
+        "storage.type.rune.go",
+        "storage.type.java",
+        "storage.type.generic.java",
+        "storage.type.object.array.java",
+        "storage.type.primitive.array.java",
+        "storage.type.primitive.java",
+        "storage.type.token.java",
+        "storage.type.cs",
+        "storage.type.generic.cs",
+        "storage.type.modifier.cs",
+        "storage.type.variable.cs",
+        "storage.type.groovy",
+        "storage.type.generic.groovy",
+        "storage.type.primitive.groovy"
       ],
       "settings": {
         "foreground": "#6A9BCC"
@@ -373,7 +418,8 @@
       "scope": [
         "string",
         "string.quoted",
-        "string.template"
+        "string.template",
+        "meta.preprocessor.string"
       ],
       "settings": {
         "foreground": "#64C663"
@@ -382,10 +428,25 @@
     {
       "name": "Regular Expressions",
       "scope": [
-        "string.regexp"
+        "string.regexp",
+        "punctuation.definition.group.regexp",
+        "keyword.operator.quantifier.regexp",
+        "keyword.operator.plus.exponent",
+        "keyword.operator.minus.exponent"
       ],
       "settings": {
         "foreground": "#CA8A04"
+      }
+    },
+    {
+      "name": "Regex Character Classes",
+      "scope": [
+        "constant.character.character-class.regexp",
+        "constant.other.character-class.regexp",
+        "constant.character.set.regexp"
+      ],
+      "settings": {
+        "foreground": "#52B2C9"
       }
     },
     {
@@ -417,7 +478,9 @@
     {
       "name": "Numbers",
       "scope": [
-        "constant.numeric"
+        "constant.numeric",
+        "keyword.other.unit",
+        "meta.preprocessor.numeric"
       ],
       "settings": {
         "foreground": "#827DBD"
@@ -488,7 +551,7 @@
         "support.class"
       ],
       "settings": {
-        "foreground": "#4EC9B0"
+        "foreground": "#64C663"
       }
     },
     {
@@ -557,7 +620,10 @@
       "name": "CSS Selectors",
       "scope": [
         "entity.other.attribute-name.class",
-        "entity.other.attribute-name.id"
+        "entity.other.attribute-name.id",
+        "entity.other.attribute-name.parent-selector.css",
+        "entity.other.attribute-name.parent.less",
+        "entity.other.attribute-name.scss"
       ],
       "settings": {
         "foreground": "#FAC35F"
@@ -598,6 +664,69 @@
       ],
       "settings": {
         "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Markdown Italic",
+      "scope": [
+        "markup.italic"
+      ],
+      "settings": {
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Markdown Strikethrough",
+      "scope": [
+        "markup.strikethrough"
+      ],
+      "settings": {
+        "fontStyle": "strikethrough"
+      }
+    },
+    {
+      "name": "Markdown Inline Code",
+      "scope": [
+        "markup.inline.raw"
+      ],
+      "settings": {
+        "foreground": "#BAD0EC"
+      }
+    },
+    {
+      "name": "Markup Inserted (Diff Added)",
+      "scope": [
+        "markup.inserted"
+      ],
+      "settings": {
+        "foreground": "#64C663"
+      }
+    },
+    {
+      "name": "Markup Deleted (Diff Removed)",
+      "scope": [
+        "markup.deleted"
+      ],
+      "settings": {
+        "foreground": "#FF6B80"
+      }
+    },
+    {
+      "name": "Markup Changed (Diff Modified)",
+      "scope": [
+        "markup.changed"
+      ],
+      "settings": {
+        "foreground": "#6A9BCC"
+      }
+    },
+    {
+      "name": "Markdown List Bullets",
+      "scope": [
+        "punctuation.definition.list.begin.markdown"
+      ],
+      "settings": {
+        "foreground": "#6A9BCC"
       }
     },
     {
@@ -654,6 +783,78 @@
       ],
       "settings": {
         "foreground": "#DED8CE"
+      }
+    },
+    {
+      "name": "CSS Custom Properties",
+      "scope": [
+        "source.css variable",
+        "variable.css",
+        "variable.argument.css",
+        "support.constant.property-value",
+        "support.constant.font-name",
+        "support.constant.media-type",
+        "support.constant.color"
+      ],
+      "settings": {
+        "foreground": "#52B2C9"
+      }
+    },
+    {
+      "name": "Python Dict Keys",
+      "scope": [
+        "meta.structure.dictionary.key.python"
+      ],
+      "settings": {
+        "foreground": "#6A9BCC"
+      }
+    },
+    {
+      "name": "Git Rebase Commands",
+      "scope": [
+        "support.function.git-rebase"
+      ],
+      "settings": {
+        "foreground": "#D97757"
+      }
+    },
+    {
+      "name": "Git Rebase SHA Hashes",
+      "scope": [
+        "constant.sha.git-rebase"
+      ],
+      "settings": {
+        "foreground": "#827DBD"
+      }
+    },
+    {
+      "name": "Embedded Code Reset",
+      "scope": [
+        "meta.embedded",
+        "source.groovy.embedded",
+        "meta.embedded.assembly"
+      ],
+      "settings": {
+        "foreground": "#DED8CE"
+      }
+    },
+    {
+      "name": "PHP Embedded Markers",
+      "scope": [
+        "punctuation.section.embedded.begin.php",
+        "punctuation.section.embedded.end.php"
+      ],
+      "settings": {
+        "foreground": "#D97757"
+      }
+    },
+    {
+      "name": "HTML/XML Tag Punctuation",
+      "scope": [
+        "punctuation.definition.tag"
+      ],
+      "settings": {
+        "foreground": "#999999"
       }
     }
   ]
