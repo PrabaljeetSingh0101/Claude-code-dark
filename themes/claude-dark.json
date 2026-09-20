@@ -256,6 +256,7 @@
     "symbolIcon.numberForeground": "#827DBD",
     "symbolIcon.booleanForeground": "#52B2C9",
     "symbolIcon.keywordForeground": "#D97757",
+    "symbolIcon.operatorForeground": "#D3869B",
     "menu.background": "#202021",
     "menu.foreground": "#DED8CE",
     "menu.selectionBackground": "#151515",
@@ -337,6 +338,9 @@
     },
     "numberLiteral": {
       "foreground": "#827DBD"
+    },
+    "operator": {
+      "foreground": "#D3869B"
     }
   },
   "tokenColors": [
@@ -572,7 +576,7 @@
         "keyword.operator"
       ],
       "settings": {
-        "foreground": "#C3C2B7"
+        "foreground": "#D3869B"
       }
     },
     {
