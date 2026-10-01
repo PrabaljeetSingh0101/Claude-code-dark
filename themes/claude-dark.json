@@ -23,7 +23,7 @@
     "titleBar.border": "#2a2a29",
     "activityBar.background": "#1F1F1F",
     "activityBar.foreground": "#DED8CE",
-    "activityBar.inactiveForeground": "#999999",
+    "activityBar.inactiveForeground": "#555351",
     "activityBar.activeBorder": "#C3C2B7",
     "activityBar.activeFocusBorder": "#C3C2B7",
     "activityBar.activeBackground": "#2B2825",
