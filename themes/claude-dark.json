@@ -7,6 +7,8 @@
     "descriptionForeground": "#999999",
     "errorForeground": "#FF6B80",
     "icon.foreground": "#999999",
+    "textLink.foreground": "#7DAEAE",
+    "textLink.activeForeground": "#91C4C4",
     "focusBorder": "#C3C2B780",
     "contrastBorder": "#00000000",
     "contrastActiveBorder": "#00000000",
