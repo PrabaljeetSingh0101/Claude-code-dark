@@ -1,8 +1,34 @@
 # Changelog
 
-All notable changes to **Claude Code Dark** are documented here.
+All notable changes to **Claude Clay Dark** are documented here.
 
 This format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project uses [Semantic Versioning](https://semver.org/).
+
+## [1.4.1] - 2026-10-01
+
+### Added
+- **Dark Modern Functional Parity & Language Token Coverage**:
+  - Semantic tokens: `operator`, `newOperator`, `stringLiteral`, `customLiteral`, and `numberLiteral`.
+  - C++ Operators & Keywords: Added support for `keyword.operator.new/delete/cast/sizeof/alignof/typeid/noexcept/instanceof/wordlike` and `keyword.other.using`.
+  - Language-Specific Types: Added deep coverage for Go (`int`, `float64`, `bool`, `string`, `byte`, `error`, `rune`), Java (`primitive`, `generic`, `array`, `token`), C# (`generic`, `modifier`, `variable`), and Groovy.
+  - Regular Expression Scopes: Group punctuation and quantifiers styled in dark gold (`#CA8A04`), character classes (`\d`, `\w`, `\s`) in cyan (`#52B2C9`).
+  - Markdown Styling: Support for italic, strikethrough, inline code (`#BAD0EC`), list bullets, and diff markup (`markup.inserted` green, `markup.deleted` red, `markup.changed` blue).
+  - Web & Scripting Scopes: CSS/SCSS custom properties (`#52B2C9`), parent selectors `&`, Python dictionary keys (`#6A9BCC`), and Python logical operators.
+  - Git Rebase: Interactive rebase commands (`#D97757`) and commit SHA hashes (`#827DBD`).
+- **UI Hyperlinks**: Mapped `textLink.foreground` to `#7DAEAE` and `textLink.activeForeground` to `#91C4C4` for clean, cohesive links across the workbench.
+
+### Changed
+- **Editor Canvas Background**: Updated editor background, tab active background, gutter, sticky scroll, and widgets to a refined `#1F1F1F`.
+- **Top Tab Bar**: Set the tab bar container and inactive tabs background to `#262626` while maintaining seamless integration with active file tabs.
+- **Activity Bar (Left Sidebar)**:
+  - Background updated to `#1F1F1F`.
+  - Active/selected item pill background set to `#35322E`.
+  - Active icon color set to `#A0917D`.
+  - Inactive/unselected icons muted to `#555351`.
+- **Action Buttons**: Styled all UI buttons (e.g., "Open Folder", "Clone Repository") with a tactile `#B3A791` background, `#202020` high-contrast text, `#C4B8A2` hover state, and `#9E927C` separator.
+- **Types & Classes Palette**: Separated types and classes from strings, styling them with a distinctive sage/aqua `#83A598` across semantic tokens, TextMate scopes, and symbol icons.
+- **Strings Palette**: Enhanced string literals, quoted strings, and template strings to a warm olive `#9FC067`.
+- **Operators**: Styled mathematical and symbolic operators (`+`, `-`, `=`, `>`, `<`, etc.) with magenta/purple `#D3869B` across TextMate rules, semantic tokens, and symbol icons.
 
 ## [1.3.2] - 2026-08-15
 
