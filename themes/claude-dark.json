@@ -21,7 +21,7 @@
     "titleBar.inactiveBackground": "#171716",
     "titleBar.inactiveForeground": "#999999",
     "titleBar.border": "#2a2a29",
-    "activityBar.background": "#171716",
+    "activityBar.background": "#1F1F1F",
     "activityBar.foreground": "#DED8CE",
     "activityBar.inactiveForeground": "#999999",
     "activityBar.activeBorder": "#C3C2B7",
