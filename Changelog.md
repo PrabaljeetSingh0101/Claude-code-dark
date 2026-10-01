@@ -25,7 +25,7 @@ This format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), an
   - Active/selected item pill background set to `#35322E`.
   - Active icon color set to `#A0917D`.
   - Inactive/unselected icons muted to `#555351`.
-- **Action Buttons**: Styled all UI buttons (e.g., "Open Folder", "Clone Repository") with a tactile `#B3A791` background, `#202020` high-contrast text, `#C4B8A2` hover state, and `#9E927C` separator.
+- **Action Buttons**: Styled all UI buttons (e.g., "Open Folder", "Clone Repository") with a sleek `#292929` background, `#F0EFEC` warm light text, `#383838` hover state, and `#3D3D3D` separator.
 - **Types & Classes Palette**: Separated types and classes from strings, styling them with a distinctive sage/aqua `#83A598` across semantic tokens, TextMate scopes, and symbol icons.
 - **Strings Palette**: Enhanced string literals, quoted strings, and template strings to a warm olive `#9FC067`.
 - **Operators**: Styled mathematical and symbolic operators (`+`, `-`, `=`, `>`, `<`, etc.) with magenta/purple `#D3869B` across TextMate rules, semantic tokens, and symbol icons.
