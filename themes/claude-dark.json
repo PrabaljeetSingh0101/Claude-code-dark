@@ -259,16 +259,16 @@
     "symbolIcon.booleanForeground": "#52B2C9",
     "symbolIcon.keywordForeground": "#D97757",
     "symbolIcon.operatorForeground": "#D3869B",
-    "menu.background": "#202021",
+    "menu.background": "#262624",
     "menu.foreground": "#DED8CE",
     "menu.selectionBackground": "#151515",
     "menu.selectionForeground": "#DED8CE",
     "menu.separatorBackground": "#2a2a29",
     "menu.border": "#2a2a29",
-    "dropdown.background": "#202021",
+    "dropdown.background": "#262624",
     "dropdown.foreground": "#DED8CE",
     "dropdown.border": "#2a2a29",
-    "dropdown.listBackground": "#202021"
+    "dropdown.listBackground": "#262624"
   },
   "semanticHighlighting": true,
   "semanticTokenColors": {
