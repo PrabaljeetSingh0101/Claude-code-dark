@@ -4,7 +4,7 @@ All notable changes to **Claude Clay Dark** are documented here.
 
 This format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project uses [Semantic Versioning](https://semver.org/).
 
-## [1.4.5] - 2026-12-08
+## [1.5.0] - 2026-12-08
 
 ### Changed
 - **Warm Surface Palette**: Shifted core workbench surfaces to warmer olive-charcoal tones:
