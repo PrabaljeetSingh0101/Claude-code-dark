@@ -13,6 +13,7 @@ This format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), an
   - **Top Tab Bar & Inactive Tabs**: Updated from `#262626` to `#292824`.
   - **Menus & Dropdowns**: Updated menu, submenu, and dropdown backgrounds from `#202021` to `#32312D`.
   - **Notifications**: Updated notification toasts and notification center header background from `#292929` to `#2C2B27`.
+- **Primary Text & Foreground**: Updated workbench text, editor foreground, symbol icons, variables, properties, parameters, and namespaces from `#DED8CE` to `#DDCCC0`.
 - **Action Buttons**: Updated button backgrounds (`button.background`, `button.secondaryBackground`, `extensionButton.prominentBackground`) from `#292929` to `#373633` with `#4A4944` hover state and `#4D4C47` separator.
 
 ## [1.4.1] - 2026-10-01
