@@ -4,6 +4,17 @@ All notable changes to **Claude Clay Dark** are documented here.
 
 This format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project uses [Semantic Versioning](https://semver.org/).
 
+## [1.4.5] - 2026-12-08
+
+### Changed
+- **Warm Surface Palette**: Shifted core workbench surfaces to warmer olive-charcoal tones:
+  - **Title Bar, Sidebar & Status Bar**: Updated from `#171716` to `#1A1915`.
+  - **Editor Canvas & Surfaces**: Updated editor background, active tab, activity bar, gutter, sticky scroll, widgets, panel, input, terminal, breadcrumbs, and peek view from `#1F1F1F` to `#22211D` (with sticky scroll border set to `#32312D`).
+  - **Top Tab Bar & Inactive Tabs**: Updated from `#262626` to `#292824`.
+  - **Menus & Dropdowns**: Updated menu, submenu, and dropdown backgrounds from `#202021` to `#32312D`.
+  - **Notifications**: Updated notification toasts and notification center header background from `#292929` to `#2C2B27`.
+- **Action Buttons**: Updated button backgrounds (`button.background`, `button.secondaryBackground`, `extensionButton.prominentBackground`) from `#292929` to `#373633` with `#4A4944` hover state and `#4D4C47` separator.
+
 ## [1.4.1] - 2026-10-01
 
 ### Added
