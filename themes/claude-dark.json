@@ -55,7 +55,7 @@
     "editorLineNumber.activeForeground": "#999999",
     "editorCursor.foreground": "#BBBEBF",
     "editorStickyScroll.background": "#21201D",
-    "editorStickyScroll.border": "#32312D",
+    "editorStickyScroll.border": "#31302D",
     "editor.selectionBackground": "#5598E773",
     "editor.inactiveSelectionBackground": "#5598E735",
     "editor.selectionHighlightBackground": "#5598E735",
@@ -259,16 +259,16 @@
     "symbolIcon.booleanForeground": "#52B2C9",
     "symbolIcon.keywordForeground": "#D97757",
     "symbolIcon.operatorForeground": "#D3869B",
-    "menu.background": "#32312D",
+    "menu.background": "#31302D",
     "menu.foreground": "#DED8CE",
     "menu.selectionBackground": "#151515",
     "menu.selectionForeground": "#DED8CE",
     "menu.separatorBackground": "#2a2a29",
     "menu.border": "#2a2a29",
-    "dropdown.background": "#32312D",
+    "dropdown.background": "#31302D",
     "dropdown.foreground": "#DED8CE",
     "dropdown.border": "#2a2a29",
-    "dropdown.listBackground": "#32312D"
+    "dropdown.listBackground": "#31302D"
   },
   "semanticHighlighting": true,
   "semanticTokenColors": {
