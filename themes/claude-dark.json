@@ -9,7 +9,7 @@
     "icon.foreground": "#999999",
     "textLink.foreground": "#7DAEAE",
     "textLink.activeForeground": "#91C4C4",
-    "focusBorder": "#C3C2B780",
+    "focusBorder": "#32302f",
     "contrastBorder": "#00000000",
     "contrastActiveBorder": "#00000000",
     "widget.shadow": "#00000080",
