@@ -4,6 +4,29 @@ All notable changes to **Claude Clay Dark** are documented here.
 
 This format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project uses [Semantic Versioning](https://semver.org/).
 
+## [1.5.1] - 2026-12-12
+
+### Changed
+- **Surface Palette Refinements**:
+  - **Title Bar, Sidebar & Status Bar**: Darkened subtly from `#1A1915` to `#191815`.
+  - **Editor Canvas & Surfaces**: Updated editor background, active tab, activity bar, gutter, sticky scroll, widgets, panel, input, terminal, breadcrumbs, and peek view from `#22211D` to `#21201D`.
+  - **Top Tab Bar & Inactive Tabs**: Updated from `#292824` to `#282724`.
+- **Primary Text & Foreground**: Warmed primary workbench and syntax text from `#DDCCC0` to `#FCF1E3`.
+- **Editor Tabs & Orange Badges**:
+  - Updated `tab.activeForeground` to `#D8A657`, `modernEditorTab.activeForeground` / `list.inactiveSelectionForeground` to `#A89984`, and inactive/unfocused tab foregrounds to `#928374`.
+  - Set `activityBarBadge.foreground` to `#0F1010` for dark contrast on `#D97757` badges and Walkthrough icons.
+- **Buttons**:
+  - Primary buttons (`button.background`, `extensionButton.prominentBackground`) updated to `#A89984` with `#202020` text and `#B9AB97` hover.
+  - Secondary buttons (`button.secondaryBackground`) inverted to `#202020` dark background with `#A89984` text and `#2E2D2A` hover.
+- **Notifications & List Highlights**:
+  - Updated `notifications.background` and `notificationCenterHeader.background` to `#32302f`, `notifications.foreground` to `#A7A195`, and header/link text to `#928374`.
+  - Replaced blue list selections with warm dark tones (`list.activeSelectionBackground` `#20202099`, `list.focusBackground` `#20202080`, `list.inactiveSelectionBackground` `#2e2c2b80`, `#ddc7a1` text) and `#3F3F3F` menu/list hover (`list.hoverBackground`, `menu.selectionBackground`).
+- **Borders, Separators & Guide Lines**:
+  - Set outer pane & widget dividing lines (`activityBar.border`, `sideBar.border`, `sideBarSectionHeader.border`, `editorGroup.border`, `editorWidget.border`, `editorSuggestWidget.border`, `editorHoverWidget.border`, `panel.border`, `statusBar.border`) to `#0f1010`.
+  - Set tab borders (`tab.border`, `editorGroupHeader.tabsBorder`) to `#2a2827`, active tab/activity indicators (`tab.activeBorderTop`, `activityBar.activeBorder`) and `menu.separatorBackground` to `#d8a657`, and `panelTitle.activeBorder` to `#928374`.
+  - Updated `focusBorder`, `input.border`, `dropdown.border`, `notifications.border`, `notificationCenter.border`, `notificationToast.border`, `editor.lineHighlightBorder`, and Settings editor borders to `#32302f`.
+  - Updated indent guides (`#32302fFF` / `#514945FF`), tree indent/bracket/peek/inputOption borders (`#7c6f64`), editor rulers (`#ab6c7d`), overview rulers, validation borders, and markdown blockquote/separator lines.
+
 ## [1.5.0] - 2026-12-08
 
 ### Changed
