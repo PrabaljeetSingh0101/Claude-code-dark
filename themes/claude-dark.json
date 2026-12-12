@@ -198,7 +198,7 @@
     "notifications.background": "#32302f",
     "notificationCenterHeader.background": "#32302f",
     "notificationCenterHeader.foreground": "#928374",
-    "notifications.foreground": "#d4be98",
+    "notifications.foreground": "#A7A195",
     "notifications.border": "#32302f",
     "notificationCenter.border": "#32302f",
     "notificationToast.border": "#32302f",
