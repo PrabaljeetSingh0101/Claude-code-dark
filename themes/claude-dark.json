@@ -2,7 +2,7 @@
   "name": "Claude Code Dark",
   "type": "dark",
   "colors": {
-    "foreground": "#F4F2EB",
+    "foreground": "#F6F3E9",
     "disabledForeground": "#99999980",
     "descriptionForeground": "#999999",
     "errorForeground": "#FF6B80",
@@ -52,7 +52,7 @@
     "tab.unfocusedInactiveForeground": "#928374",
     "tab.border": "#2a2827",
     "editor.background": "#21201D",
-    "editor.foreground": "#F4F2EB",
+    "editor.foreground": "#F6F3E9",
     "editorLineNumber.foreground": "#505050",
     "editorLineNumber.activeForeground": "#999999",
     "editorCursor.foreground": "#BBBEBF",
@@ -90,7 +90,7 @@
     "editorGutter.modifiedBackground": "#E0AD72",
     "editorGutter.deletedBackground": "#C74E39",
     "editorWidget.background": "#21201D",
-    "editorWidget.foreground": "#F4F2EB",
+    "editorWidget.foreground": "#F6F3E9",
     "editorWidget.border": "#0f1010",
     "editorSuggestWidget.background": "#21201D",
     "editorSuggestWidget.border": "#0f1010",
@@ -106,7 +106,7 @@
     "diffEditor.removedLineBackground": "#7A293620",
     "panel.background": "#21201D",
     "panel.border": "#0f1010",
-    "panelTitle.activeForeground": "#F4F2EB",
+    "panelTitle.activeForeground": "#F6F3E9",
     "panelTitle.inactiveForeground": "#999999",
     "panelTitle.activeBorder": "#928374",
     "statusBar.background": "#191815",
@@ -116,14 +116,14 @@
     "statusBar.noFolderForeground": "#999999",
     "statusBar.noFolderBorder": "#171819",
     "statusBar.debuggingBackground": "#264F78",
-    "statusBar.debuggingForeground": "#F4F2EB",
+    "statusBar.debuggingForeground": "#F6F3E9",
     "statusBar.debuggingBorder": "#ea6962",
     "statusBarItem.hoverBackground": "#323233",
-    "statusBarItem.hoverForeground": "#F4F2EB",
+    "statusBarItem.hoverForeground": "#F6F3E9",
     "statusBarItem.remoteBackground": "#D97757",
-    "statusBarItem.remoteForeground": "#F4F2EB",
+    "statusBarItem.remoteForeground": "#F6F3E9",
     "input.background": "#21201D",
-    "input.foreground": "#F4F2EB",
+    "input.foreground": "#F6F3E9",
     "input.border": "#32302f",
     "inputOption.activeBorder": "#7c6f64",
     "inputValidation.errorBorder": "#ea6962",
@@ -139,7 +139,7 @@
     "extensionButton.prominentForeground": "#202020",
     "extensionButton.prominentHoverBackground": "#B9AB97",
     "list.activeSelectionBackground": "#264F78",
-    "list.activeSelectionForeground": "#F4F2EB",
+    "list.activeSelectionForeground": "#F6F3E9",
     "list.inactiveSelectionForeground": "#A89984",
     "list.hoverBackground": "#3F3F3F",
     "list.focusBackground": "#264F7880",
@@ -189,7 +189,7 @@
     "breadcrumb.background": "#21201D",
     "breadcrumb.foreground": "#999999",
     "breadcrumb.focusForeground": "#D97757",
-    "breadcrumb.activeSelectionForeground": "#F4F2EB",
+    "breadcrumb.activeSelectionForeground": "#F6F3E9",
     "breadcrumbPicker.background": "#21201D",
     "notifications.background": "#2C2B27",
     "notificationCenterHeader.background": "#2C2B27",
@@ -207,11 +207,11 @@
     "peekViewEditorGutter.background": "#21201D",
     "peekViewEditor.matchHighlightBackground": "#FBBC0430",
     "peekViewResult.background": "#21201D",
-    "peekViewResult.fileForeground": "#F4F2EB",
+    "peekViewResult.fileForeground": "#F6F3E9",
     "peekViewResult.lineForeground": "#999999",
     "peekViewResult.matchHighlightBackground": "#D9775730",
     "peekViewResult.selectionBackground": "#264F78",
-    "peekViewResult.selectionForeground": "#F4F2EB",
+    "peekViewResult.selectionForeground": "#F6F3E9",
     "peekViewTitle.background": "#21201D",
     "peekViewTitleDescription.foreground": "#999999",
     "peekViewTitleLabel.foreground": "#D97757",
@@ -245,14 +245,14 @@
     "debugConsole.infoForeground": "#6A9BCC",
     "debugConsole.sourceForeground": "#999999",
     "badge.background": "#264F78",
-    "badge.foreground": "#F4F2EB",
+    "badge.foreground": "#F6F3E9",
     "quickInput.background": "#2c2c2a",
-    "quickInput.foreground": "#F4F2EB",
+    "quickInput.foreground": "#F6F3E9",
     "quickInputList.focusBackground": "#264F78",
     "pickerGroup.border": "#ddc7a11a",
     "pickerGroup.foreground": "#C3C2B7",
     "editorHoverWidget.background": "#21201D",
-    "editorHoverWidget.foreground": "#F4F2EB",
+    "editorHoverWidget.foreground": "#F6F3E9",
     "editorHoverWidget.border": "#0f1010",
     "editorInlayHint.background": "#2a2a2980",
     "editorInlayHint.foreground": "#999999",
@@ -267,22 +267,22 @@
     "symbolIcon.eventForeground": "#FAC35F",
     "symbolIcon.methodForeground": "#BAD0EC",
     "symbolIcon.interfaceForeground": "#83A598",
-    "symbolIcon.propertyForeground": "#F4F2EB",
-    "symbolIcon.variableForeground": "#F4F2EB",
+    "symbolIcon.propertyForeground": "#F6F3E9",
+    "symbolIcon.variableForeground": "#F6F3E9",
     "symbolIcon.stringForeground": "#9FC067",
     "symbolIcon.numberForeground": "#827DBD",
     "symbolIcon.booleanForeground": "#52B2C9",
     "symbolIcon.keywordForeground": "#D97757",
     "symbolIcon.operatorForeground": "#D3869B",
     "menu.background": "#32312D",
-    "menu.foreground": "#F4F2EB",
+    "menu.foreground": "#F6F3E9",
     "menu.selectionBackground": "#3F3F3F",
-    "menu.selectionForeground": "#F4F2EB",
+    "menu.selectionForeground": "#F6F3E9",
     "menu.selectionBorder": "#202020",
     "menu.separatorBackground": "#d8a657",
     "menubar.selectionBorder": "#202020",
     "dropdown.background": "#32312D",
-    "dropdown.foreground": "#F4F2EB",
+    "dropdown.foreground": "#F6F3E9",
     "dropdown.border": "#32302f",
     "dropdown.listBackground": "#32312D",
     "settings.checkboxBorder": "#32302f",
@@ -312,7 +312,7 @@
       "foreground": "#827DBD"
     },
     "namespace": {
-      "foreground": "#F4F2EB"
+      "foreground": "#F6F3E9"
     },
     "function": {
       "foreground": "#FAC35F"
@@ -324,7 +324,7 @@
       "foreground": "#FAC35F"
     },
     "variable": {
-      "foreground": "#F4F2EB"
+      "foreground": "#F6F3E9"
     },
     "variable.readonly": {
       "foreground": "#827DBD"
@@ -333,10 +333,10 @@
       "foreground": "#827DBD"
     },
     "property": {
-      "foreground": "#F4F2EB"
+      "foreground": "#F6F3E9"
     },
     "parameter": {
-      "foreground": "#F4F2EB"
+      "foreground": "#F6F3E9"
     },
     "keyword": {
       "foreground": "#D97757"
@@ -593,7 +593,7 @@
         "entity.name.namespace"
       ],
       "settings": {
-        "foreground": "#F4F2EB"
+        "foreground": "#F6F3E9"
       }
     },
     {
@@ -622,7 +622,7 @@
         "variable.other.property"
       ],
       "settings": {
-        "foreground": "#F4F2EB"
+        "foreground": "#F6F3E9"
       }
     },
     {
@@ -812,7 +812,7 @@
         "storage.modifier.import.java"
       ],
       "settings": {
-        "foreground": "#F4F2EB"
+        "foreground": "#F6F3E9"
       }
     },
     {
@@ -865,7 +865,7 @@
         "meta.embedded.assembly"
       ],
       "settings": {
-        "foreground": "#F4F2EB"
+        "foreground": "#F6F3E9"
       }
     },
     {
