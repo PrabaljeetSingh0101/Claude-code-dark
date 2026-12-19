@@ -11,7 +11,8 @@ Claude Clay Dark has a new palette from the editor to the terminal. The theme na
 ### Changed
 
 - Applied Warm Dusk across the window, with a charcoal editor (`#1B1A17`), darker sidebar and title bar (`#161512`), and soft cream text (`#F0E4D2`).
-- Softened hover and focus backgrounds in menus, Settings, and the Command Palette while keeping the keyboard focus outlines visible.
+- Reduced the orange tint on hover in menus and lists (`#3D352C`), Settings rows (`#2D2720`), and tabs, toolbars, and secondary buttons (`#3B352D`). Selected rows and keyboard focus outlines remain distinct.
+- Updated the README introduction to describe the quiet morning that inspired the palette.
 - Paired clay keywords with sky-blue primitive types, mint classes, honey functions, and leaf-green methods. Numbers are violet, booleans are orchid, and nested brackets cycle through ochre, rose, and iris.
 - Updated buttons, links, badges, menus, notifications, and command results. Blue text selection remains in place.
 - Carried the palette into Git decorations, diffs, the integrated terminal, debugging, and test results.

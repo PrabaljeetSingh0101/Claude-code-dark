@@ -1,8 +1,6 @@
 # Claude Clay Dark
 
-A quiet, cozy dark theme for VS Code.
-
-Gentle on the eyes, kind to your mind.
+A quiet morning. Earthy warmth. A little sunlight through the window. The feeling of being somewhere safe, doing something you love.
 
 ## About
 
