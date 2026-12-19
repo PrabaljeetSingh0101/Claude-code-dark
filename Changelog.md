@@ -4,6 +4,14 @@ All notable changes to **Claude Clay Dark** are documented here.
 
 This format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project uses [Semantic Versioning](https://semver.org/).
 
+## [1.5.12] - 2026-12-19
+
+### Changed
+- **Types & Classes Palette**: Updated `#83A598` to `#7DAEA3` across symbol icons (`symbolIcon.classForeground`, `symbolIcon.enumeratorForeground`, `symbolIcon.interfaceForeground`), semantic tokens (`class`, `interface`, `type`, `enum`), and TextMate scopes (`entity.name.type`, `entity.name.class`, `support.type`, `support.class`).
+- **Notification & Button Hover Colors**: Matched `darkHard.json` hover styling:
+  - Updated `button.hoverBackground` and `extensionButton.prominentHoverBackground` from `#B9AB97` to `#928374`.
+  - Updated `list.hoverBackground` from `#3F3F3F` to `#2a282799` and added `list.hoverForeground` set to `#ddc7a1`.
+
 ## [1.5.1] - 2026-12-12
 
 ### Changed
