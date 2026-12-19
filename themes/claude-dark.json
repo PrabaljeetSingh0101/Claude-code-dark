@@ -270,6 +270,13 @@
     "editorCodeLens.foreground": "#A39887",
     "tree.indentGuidesStroke": "#4E463C",
     "symbolIcon.classForeground": "#8FC4AC",
+    "symbolIcon.structForeground": "#8FC4AC",
+    "symbolIcon.typeParameterForeground": "#8FC4AC",
+    "symbolIcon.keyForeground": "#79ABE0",
+    "symbolIcon.nullForeground": "#C596CF",
+    "symbolIcon.constantForeground": "#AB91DE",
+    "symbolIcon.enumeratorMemberForeground": "#AB91DE",
+    "symbolIcon.constructorForeground": "#F0B574",
     "symbolIcon.enumeratorForeground": "#8FC4AC",
     "symbolIcon.eventForeground": "#F0B574",
     "symbolIcon.methodForeground": "#89B482", // Leaf
@@ -298,7 +305,9 @@
     "settings.numberInputBorder": "#514B43",
     "settings.textInputBorder": "#514B43",
     "debugExceptionWidget.border": "#202020",
-    "textBlockQuote.border": "#a89984",
+    "textBlockQuote.border": "#A39887",
+    "textPreformat.foreground": "#89B482",
+    "textCodeBlock.background": "#252421",
     "textSeparator.foreground": "#514B43",
     "tab.hoverBackground": "#3B352D",
     "tab.hoverForeground": "#F0E4D2",
@@ -439,8 +448,13 @@
       "foreground": "#8FC4AC"
     },
     "enumMember": {
-      "foreground": "#8A85C6"
+      "foreground": "#AB91DE"
     },
+    "struct": { "foreground": "#8FC4AC" },
+    "typeParameter": { "foreground": "#8FC4AC" },
+    "decorator": { "foreground": "#D97757" },
+    "regexp": { "foreground": "#D8A657" },
+    "event": { "foreground": "#F0B574" },
     "namespace": {
       "foreground": "#F0E4D2" // Soft cream
     },
@@ -451,20 +465,25 @@
       "foreground": "#89B482" // Leaf
     },
     "macro": {
-      "foreground": "#FAC35F"
+      "foreground": "#F0B574"
     },
     "variable": {
       "foreground": "#F0E4D2" // Soft cream
     },
     "variable.readonly": {
-      "foreground": "#8A85C6"
+      "foreground": "#AB91DE"
     },
     "variable.defaultLibrary": {
-      "foreground": "#8A85C6"
+      "foreground": "#AB91DE"
     },
     "property": {
       "foreground": "#F0E4D2" // Soft cream
     },
+    "property:json": { "foreground": "#79ABE0" },
+    "property:jsonc": { "foreground": "#79ABE0" },
+    "property:jsonl": { "foreground": "#79ABE0" },
+    "property:yaml": { "foreground": "#79ABE0" },
+    "property:toml": { "foreground": "#79ABE0" },
     "parameter": {
       "foreground": "#F0E4D2" // Soft cream
     },
@@ -490,7 +509,7 @@
       "foreground": "#9EC477" // Meadow
     },
     "customLiteral": {
-      "foreground": "#8A85C6"
+      "foreground": "#AB91DE"
     },
     "numberLiteral": {
       "foreground": "#AB91DE" // Blooming violet
@@ -536,6 +555,9 @@
     {
       "name": "Storage Types",
       "scope": [
+        "source.cs keyword.type",
+        "support.type.primitive",
+        "support.type.stdint",
         "storage.type",
         "storage.type.modifier",
         "storage.type.numeric.go",
@@ -650,18 +672,37 @@
       "name": "Constants & Language Variables",
       "scope": [
         "entity.name.constant",
+        "entity.name.variable.enum-member",
+        "constant.other.caps",
+        "support.constant",
         "variable.other.constant",
         "variable.other.enummember",
         "variable.language",
         "constant.language"
       ],
       "settings": {
-        "foreground": "#8A85C6"
+        "foreground": "#AB91DE"
       }
     },
     {
       "name": "Booleans & Null",
       "scope": [
+        "constant.language.bool",
+        "constant.language.nil",
+        "constant.language.json",
+        "constant.language.c",
+        "constant.language.objc",
+        "constant.language.objcpp",
+        "constant.language.java",
+        "constant.language.groovy",
+        "constant.language.dart",
+        "constant.language.lua",
+        "constant.language.php",
+        "constant.language.powershell",
+        "constant.language.julia",
+        "constant.language.r",
+        "constant.language.asp",
+        "constant.language.hlsl",
         "constant.language.boolean",
         "constant.language.true",
         "constant.language.false",
@@ -694,6 +735,8 @@
       "name": "Function & Method Calls",
       "scope": [
         "support.function",
+        "entity.name.method",
+        "meta.method-call entity.name.function",
         "meta.function-call",
         "entity.name.function.member",
         "meta.method-call"
@@ -707,6 +750,9 @@
       "scope": [
         "entity.name.type",
         "entity.name.class",
+        "entity.name.struct",
+        "entity.name.interface",
+        "entity.name.enum",
         "support.type",
         "support.class"
       ],
@@ -720,6 +766,8 @@
         "variable",
         "variable.other",
         "variable.parameter",
+        "entity.name.variable",
+        "support.variable",
         "entity.name.namespace"
       ],
       "settings": {
@@ -790,18 +838,27 @@
       }
     },
     {
-      "name": "CSS Properties",
+      "name": "CSS Properties & Configuration Keys",
       "scope": [
-        "support.type.property-name"
+        "support.type.property-name",
+        "meta.map.key.yaml entity.name.tag.yaml",
+        "meta.mapping.key.yaml",
+        "keyword.other.definition.ini",
+        "variable.key.dotenv",
+        "variable.other.key.toml",
+        "support.type.property-name.toml",
+        "entity.name.tag.toml",
+        "constant.other.key.java"
       ],
       "settings": {
         "foreground": "#79ABE0"
       }
     },
     {
-      "name": "Markdown Headings",
+      "name": "Document Headings & Configuration Sections",
       "scope": [
-        "markup.heading"
+        "markup.heading",
+        "entity.name.section"
       ],
       "settings": {
         "foreground": "#D97757"
@@ -845,13 +902,25 @@
       }
     },
     {
-      "name": "Markdown Inline Code",
+      "name": "Inline Code & Documentation Literals",
       "scope": [
-        "markup.inline.raw"
+        "markup.inline.raw",
+        "markup.raw.inline",
+        "source.rst string.interpolated"
       ],
       "settings": {
-        "foreground": "#BAD0EC"
+        "foreground": "#89B482"
       }
+    },
+    {
+      "name": "Markdown Fence Language",
+      "scope": ["fenced_code.block.language"],
+      "settings": { "foreground": "#79ABE0" }
+    },
+    {
+      "name": "Environment Values",
+      "scope": ["property.value.dotenv"],
+      "settings": { "foreground": "#9EC477" }
     },
     {
       "name": "Markup Inserted (Diff Added)",
@@ -868,7 +937,7 @@
         "markup.deleted"
       ],
       "settings": {
-        "foreground": "#FF6B80"
+        "foreground": "#EA7971"
       }
     },
     {
@@ -886,7 +955,7 @@
         "punctuation.definition.list.begin.markdown"
       ],
       "settings": {
-        "foreground": "#79ABE0"
+        "foreground": "#D8A657"
       }
     },
     {
@@ -906,18 +975,19 @@
         "entity.other.inherited-class"
       ],
       "settings": {
-        "foreground": "#79ABE0"
+        "foreground": "#8FC4AC"
       }
     },
     {
-      "name": "C/C++ Macros",
+      "name": "Macros",
       "scope": [
+        "entity.name.function.macro",
         "entity.name.function.preprocessor",
         "entity.name.constant.preprocessor",
         "meta.preprocessor.macro"
       ],
       "settings": {
-        "foreground": "#FAC35F"
+        "foreground": "#F0B574"
       }
     },
     {
@@ -948,6 +1018,7 @@
     {
       "name": "CSS Custom Properties",
       "scope": [
+        "constant.other.color",
         "source.css variable",
         "variable.css",
         "variable.argument.css",

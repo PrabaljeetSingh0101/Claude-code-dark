@@ -4,6 +4,17 @@ All notable changes to **Claude Clay Dark** are documented here.
 
 This format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project uses [Semantic Versioning](https://semver.org/).
 
+## [2.1.0] - 2026-12-19
+
+### Added
+
+- Expanded semantic highlighting for structs, type parameters, decorators, regular expressions, and events. Updated matching symbol icons.
+
+### Changed
+
+- Updated Markdown with leaf-green inline code and ochre list markers. Links retain their sky blue, and fenced code keeps its language’s syntax colors.
+- Aligned configuration keys, macros, constants, and boolean literals across more languages, including JSON, YAML, INI, Rust, Java, and C#.
+
 ## [2.0.0] - 2026-12-19
 
 Claude Clay Dark has a new palette from the editor to the terminal. The theme name stays the same, so existing users can keep their current selection.
