@@ -1,4 +1,6 @@
 .git
+.gitignore
 .vscode
 **/*.map
 *.DS_Store
+*.vsix
