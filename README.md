@@ -1,14 +1,14 @@
-# Claude Code Dark
+# Claude Clay Dark
 
 A dark theme that feels quiet, focused, and calm.
 
-![Claude Code Dark Theme](https://github.com/PrabaljeetSingh0101/Claude-code-dark/raw/main/image.png)
+> Unofficial, not affiliated with Anthropic.
 
 ## About
 
 Calm tones, clean contrast. A theme that stays out of your way and lets you focus.
 
-Built from the Claude Code CLI palette — covers surfaces, syntax, accents, git states, and terminal.
+Covers warm clay and charcoal surfaces, syntax, accents, git states, and terminal.
 
 ---
 
