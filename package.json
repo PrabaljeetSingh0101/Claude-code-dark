@@ -1,13 +1,13 @@
 {
   "name": "claude-code-dark",
   "displayName": "Claude Clay Dark",
-  "description": "A calm, focused dark theme inspired from Claude.",
-  "version": "1.5.12",
+  "description": "An unofficial dark theme inspired by Claude’s illustrations, with warm charcoal, soft cream, and earthy greens.",
+  "version": "2.0.0",
   "publisher": "prabal",
   "license": "MIT",
   "icon": "logo.png",
   "galleryBanner": {
-    "color": "#21201D",
+    "color": "#1B1A17",
     "theme": "dark"
   },
   "engines": { "vscode": "^1.80.0" },

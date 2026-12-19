@@ -1,17 +1,15 @@
 # Claude Clay Dark
 
-A dark theme that feels quiet, focused, and calm.
+A quiet, cozy dark theme for VS Code.
 
-> Unofficial, not affiliated with Anthropic.
+Gentle on the eyes, kind to your mind.
 
 ## About
 
-Calm tones, clean contrast. A theme that stays out of your way and lets you focus.
+Warm charcoal, soft cream, earthy greens, and a little blue sky.
 
-Covers warm clay and charcoal surfaces, syntax, accents, git states, and terminal.
+Inspired by Claude’s illustrations and the gentle warmth of a slow morning.
 
 ---
 
 **Enjoy the calm.** 🤍
-
----

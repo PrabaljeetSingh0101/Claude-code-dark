@@ -4,11 +4,31 @@ All notable changes to **Claude Clay Dark** are documented here.
 
 This format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project uses [Semantic Versioning](https://semver.org/).
 
+## [2.0.0] - 2026-12-19
+
+Claude Clay Dark has a new palette from the editor to the terminal. The theme name stays the same, so existing users can keep their current selection.
+
+### Changed
+
+- Applied Warm Dusk across the window, with a charcoal editor (`#1B1A17`), darker sidebar and title bar (`#161512`), and soft cream text (`#F0E4D2`).
+- Softened hover and focus backgrounds in menus, Settings, and the Command Palette while keeping the keyboard focus outlines visible.
+- Paired clay keywords with sky-blue primitive types, mint classes, honey functions, and leaf-green methods. Numbers are violet, booleans are orchid, and nested brackets cycle through ochre, rose, and iris.
+- Updated buttons, links, badges, menus, notifications, and command results. Blue text selection remains in place.
+- Carried the palette into Git decorations, diffs, the integrated terminal, debugging, and test results.
+
+### Added
+
+- Dedicated colors for modern activity bar and tab states, notebook cells, and keyboard focus indicators.
+
+### Fixed
+
+- Made hovered menu items easier to see by matching list and menu hover colors and adding a selection outline.
+
 ## [1.5.12] - 2026-12-19
 
 ### Changed
 - **Types & Classes Palette**: Updated `#83A598` to `#7DAEA3` across symbol icons (`symbolIcon.classForeground`, `symbolIcon.enumeratorForeground`, `symbolIcon.interfaceForeground`), semantic tokens (`class`, `interface`, `type`, `enum`), and TextMate scopes (`entity.name.type`, `entity.name.class`, `support.type`, `support.class`).
-- **Notification & Button Hover Colors**: Matched `darkHard.json` hover styling:
+- **Notification & Button Hover Colors**: Updated hover styling:
   - Updated `button.hoverBackground` and `extensionButton.prominentHoverBackground` from `#B9AB97` to `#928374`.
   - Updated `list.hoverBackground` from `#3F3F3F` to `#2a282799` and added `list.hoverForeground` set to `#ddc7a1`.
 
@@ -50,7 +70,7 @@ This format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), an
 ## [1.4.1] - 2026-10-01
 
 ### Added
-- **Dark Modern Functional Parity & Language Token Coverage**:
+- **Expanded Language Token Coverage**:
   - Semantic tokens: `operator`, `newOperator`, `stringLiteral`, `customLiteral`, and `numberLiteral`.
   - C++ Operators & Keywords: Added support for `keyword.operator.new/delete/cast/sizeof/alignof/typeid/noexcept/instanceof/wordlike` and `keyword.other.using`.
   - Language-Specific Types: Added deep coverage for Go (`int`, `float64`, `bool`, `string`, `byte`, `error`, `rune`), Java (`primitive`, `generic`, `array`, `token`), C# (`generic`, `modifier`, `variable`), and Groovy.
