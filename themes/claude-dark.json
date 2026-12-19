@@ -1,5 +1,5 @@
 {
-  "name": "Claude Code Dark",
+  "name": "Claude Clay Dark",
   "type": "dark",
   "colors": {
     "foreground": "#FCF1E3",
@@ -23,7 +23,7 @@
     "titleBar.inactiveForeground": "#999999",
     "activityBar.background": "#21201D",
     "activityBar.foreground": "#A0917D",
-    "activityBar.inactiveForeground": "#555351",
+    "activityBar.inactiveForeground": "#76716A",
     "activityBar.activeBorder": "#d8a657",
     "activityBar.activeBackground": "#35322E",
     "activityBar.border": "#0f1010",
@@ -47,13 +47,13 @@
     "tab.activeBorderTop": "#d8a657",
     "tab.activeModifiedBorder": "#7daea3FF",
     "tab.inactiveBackground": "#282724",
-    "tab.inactiveForeground": "#928374",
+    "tab.inactiveForeground": "#9B8D7E",
     "tab.unfocusedActiveForeground": "#928374",
     "tab.unfocusedInactiveForeground": "#928374",
     "tab.border": "#2a2827",
     "editor.background": "#21201D",
     "editor.foreground": "#FCF1E3",
-    "editorLineNumber.foreground": "#505050",
+    "editorLineNumber.foreground": "#7C7569",
     "editorLineNumber.activeForeground": "#999999",
     "editorCursor.foreground": "#BBBEBF",
     "editorStickyScroll.background": "#21201D",
@@ -156,7 +156,7 @@
     "terminal.foreground": "#E3E1DD",
     "terminalCursor.foreground": "#bfbfbf",
     "terminal.ansiBlack": "#000000",
-    "terminal.ansiRed": "#DC2626",
+    "terminal.ansiRed": "#F05252",
     "terminal.ansiGreen": "#16A34A",
     "terminal.ansiYellow": "#CA8A04",
     "terminal.ansiBlue": "#6A9BCC",
@@ -275,7 +275,7 @@
     "symbolIcon.propertyForeground": "#FCF1E3",
     "symbolIcon.variableForeground": "#FCF1E3",
     "symbolIcon.stringForeground": "#9FC067",
-    "symbolIcon.numberForeground": "#827DBD",
+    "symbolIcon.numberForeground": "#8A85C6",
     "symbolIcon.booleanForeground": "#52B2C9",
     "symbolIcon.keywordForeground": "#D97757",
     "symbolIcon.operatorForeground": "#D3869B",
@@ -313,7 +313,7 @@
       "foreground": "#7DAEA3"
     },
     "enumMember": {
-      "foreground": "#827DBD"
+      "foreground": "#8A85C6"
     },
     "namespace": {
       "foreground": "#FCF1E3"
@@ -331,10 +331,10 @@
       "foreground": "#FCF1E3"
     },
     "variable.readonly": {
-      "foreground": "#827DBD"
+      "foreground": "#8A85C6"
     },
     "variable.defaultLibrary": {
-      "foreground": "#827DBD"
+      "foreground": "#8A85C6"
     },
     "property": {
       "foreground": "#FCF1E3"
@@ -349,7 +349,7 @@
       "foreground": "#9FC067"
     },
     "number": {
-      "foreground": "#827DBD"
+      "foreground": "#8A85C6"
     },
     "boolean": {
       "foreground": "#52B2C9"
@@ -364,10 +364,10 @@
       "foreground": "#9FC067"
     },
     "customLiteral": {
-      "foreground": "#827DBD"
+      "foreground": "#8A85C6"
     },
     "numberLiteral": {
-      "foreground": "#827DBD"
+      "foreground": "#8A85C6"
     },
     "operator": {
       "foreground": "#D3869B"
@@ -517,7 +517,7 @@
         "meta.preprocessor.numeric"
       ],
       "settings": {
-        "foreground": "#827DBD"
+        "foreground": "#8A85C6"
       }
     },
     {
@@ -530,7 +530,7 @@
         "constant.language"
       ],
       "settings": {
-        "foreground": "#827DBD"
+        "foreground": "#8A85C6"
       }
     },
     {
@@ -858,7 +858,7 @@
         "constant.sha.git-rebase"
       ],
       "settings": {
-        "foreground": "#827DBD"
+        "foreground": "#8A85C6"
       }
     },
     {

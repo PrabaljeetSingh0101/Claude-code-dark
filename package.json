@@ -23,6 +23,7 @@
   },
   "contributes": {
     "themes": [{
+      "id": "Claude Clay Dark",
       "label": "Claude Clay Dark",
       "uiTheme": "vs-dark",
       "path": "./themes/claude-dark.json"
